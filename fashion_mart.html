@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      color: #222;
+    }
+
+    .a1 {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      position: fixed;
+      background-color: #d3d3d3;
+      width: 100%;
+      padding: 15px 30px;
+      top: 0;
+      left: 0;
+      z-index: 1000;
+    }
+
+    .a1 a {
+      color: black;
+      font-size: 18px;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .dropdown1, .dropdown2,.dropdown3,.dropdown4 {
+      display: none;
+      position: absolute;
+      background-color: white;
+      width: 180px;
+      z-index: 1;
+      top: 100%;
+      left: 0;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .dropdown1 a, .dropdown2 a ,.dropdown3 a,.dropdown4 a {
+      padding: 12px;
+      display: block;
+      color: black;
+      font-size: 14px;
+    }
+
+    .dropdown1 a:hover, .dropdown2 a:hover,.dropdown3 a:hover,.dropdown4 a:hover {
+      background-color: #f1f1f1;
+    }
+
+    .home:hover .dropdown1,
+    .shop:hover .dropdown2,
+    .blog:hover .dropdown3,
+    .pages:hover .dropdown4 {
+      display: block;
+    }
+
+    .home, .shop ,.blog ,.pages{
+      position: relative;
+    }
+
+    .a7 {
+      display: flex;
+      margin-left: auto;
+      gap: 20px;
+    }
+
+    .a4 {
+      font-size: 16px;
+      color: black;
+    }
+
+    /* -------- New Collections Section -------- */
+    .b1 {
+      margin-top: 150px; /* push below navbar */
+      text-align: center;
+      padding: 40px;
+    }
+
+    .b1 h1 {
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+
+    .b1 p {
+      max-width: 700px;
+      margin: 0 auto;
+      font-size: 16px;
+      line-height: 1.6;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <div class="a1">
+    <div class="a">
+      <h1>KAIRA</h1>
+    </div>
+
+    <div class="home">
+      <a class="home_head">HOME ▼</a>
+      <div class="dropdown1">
+        <a>HOME LAYOUT 1</a>
+        <a>HOME LAYOUT 2</a>
+        <a>HOME LAYOUT 3</a>
+        <a>HOME LAYOUT 4</a>
+      </div>
+    </div>
+
+    <div class="shop">
+      <a class="shop_head">SHOP ▼</a>
+      <div class="dropdown2">
+        <a>SHOP LAYOUT 1</a>
+        <a>SHOP LAYOUT 2</a>
+      </div>
+    </div>
+
+    <div class="blog">
+      <a class="blog_head">BLOG ▼</a>
+      <div class="dropdown3">
+        <a>BLOG CLASSIC</a>
+        <a>BLOG GRID WITH SIDEBAR</a>
+        <a>BLOG GRID FOUR COLUMN</a>
+        <a>BLOG NO SIDEBAR</a>
+        <a>BLOG RIGHT SIDEBAR</a>
+        <a>SINGLE POST</a>
+        <a>SINGLE POST NO SIDEBAR</a>
+      </div>
+    </div>
+
+    <div class="pages">
+      <a class="pages_head">PAGES ▼</a>
+      <div class="dropdown4">
+        <a>ABOUT</a>
+        <a>CART</a>
+        <a>CHECKOUT</a>
+        <a>COMMING SOON</a>
+        <a>CONTACT</a>
+        <a>ERROR PAGE</a>
+        <a>SINGLE POST NO SIDEBAR</a>
+        <a>MY ACCOUNT</a>
+        <a>ORDER TRACKING</a>
+        <a>WHISLIST</a>
+      </div>
+    </div>
+
+    <div>BLOG</div>
+    <div>CONTACT</div>
+
+    <div class="a7">
+      <div class="a4">WISHLIST(0)</div>
+      <div class="a4">CART(0)</div>
+      <div class="a4">
+        <a href="./nav_search.html" target="_blank">
+          <img src="https://cdn-icons-png.flaticon.com/512/622/622669.png" alt="Search" width="25">
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Page content -->
+  <div class="b1">
+    <h1>New Collections</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe voluptas ut dolorum consequuntur, adipisci repellat! Eveniet commodi voluptatem voluptate, eum minima, in suscipit explicabo voluptatibus harum, quibusdam ex repellat eaque!</p>
+  </div>
+</body>
+</html>

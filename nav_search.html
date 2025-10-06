@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search Bar with Categories</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 50px;
+      background-color: #fafafa;
+    }
+
+    .search-container {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 30px;
+    }
+
+    .search-box {
+      display: flex;
+      align-items: center;
+      border: 2px solid #eee;
+      border-radius: 8px;
+      padding: 10px 15px;
+      width: 600px;
+      background: white;
+    }
+
+    .search-box input {
+      flex: 1;
+      border: none;
+      outline: none;
+      font-size: 16px;
+    }
+
+    .search-box img {
+      width: 20px;
+      cursor: pointer;
+    }
+
+    /* Categories */
+    .categories {
+      margin-top: 20px;
+    }
+
+    .categories h4 {
+      font-size: 12px;
+      letter-spacing: 2px;
+      font-weight: normal;
+      color: #555;
+      margin-bottom: 15px;
+    }
+
+    .categories a {
+      text-decoration: none;
+      color: black;
+      font-size: 22px;
+      margin: 0 10px;
+    }
+
+    .categories a:hover {
+      color: #0077cc;
+    }
+
+    .categories span {
+      color: gray;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="search-container">
+    <div class="search-box">
+      <input type="text" placeholder="Type and press enter">
+      <img src="https://cdn-icons-png.flaticon.com/512/622/622669.png" alt="Search">
+    </div>
+  </div>
+
+  <div class="categories">
+    <h4>BROWSE CATEGORIES</h4>
+    <a href="#">Jackets</a> <span>/</span>
+    <a href="#">T-shirts</a> <span>/</span>
+    <a href="#">Handbags</a> <span>/</span>
+    <a href="#">Accessories</a> <span>/</span>
+    <a href="#">Cosmetics</a> <span>/</span>
+    <a href="#">Dresses</a> <span>/</span>
+    <a href="#">Jumpsuits</a>
+  </div>
+
+</body>
+</html>

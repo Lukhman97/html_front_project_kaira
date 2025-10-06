@@ -1,0 +1,1369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="https://kit.fontawesome.com/4b07a7e3c6.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+ 
+  <style>
+    body {
+        margin: 0;
+        background-color: #fff;
+        color: #222;
+        }
+    
+    .a1 {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        /* position: fixed; */
+        background-color: rgba(221, 218, 218, 0.405);       
+        border-bottom: 0px solid rgba(221, 218, 218, 0.405); 
+        width: 94%;
+        padding: 15px 40px;
+        top: 0;
+        left: 0;
+        z-index: 1000;
+    }
+
+    .a1 a {
+      color: black;
+      font-size: 18px;
+
+    }
+
+    .dropdown1, .dropdown2,.dropdown3,.dropdown4 {
+      display: none;
+      position: absolute;
+      background-color: white;
+      width: 180px;
+      z-index: 1;
+
+    }
+
+    .dropdown1 a, .dropdown2 a ,.dropdown3 a,.dropdown4 a{
+      padding: 12px ;
+      display: block;
+      color: black;
+       font-size: 12px;
+      
+    }
+
+    .dropdown1 a:hover, .dropdown2 a:hover,.dropdown3 a:hover,.dropdown4 a:hover {
+      background-color: #f1f1f1;
+    }
+
+    .home:hover .dropdown1,.shop:hover .dropdown2 ,.blog:hover .dropdown3,.pages:hover .dropdown4{
+      display: block;
+    }
+
+    .home, .shop ,.blog ,.pages{
+      position: relative;
+      
+    }
+    .a7{
+        display: flex;
+        
+    }
+    .a4{
+        padding-left: 90px;
+        color: black;
+        font-size: 18px;
+    }.home{
+        padding-left: 100px;
+    }
+     .b1 {
+        /* margin-top: 100px;  */
+        text-align: center;
+        padding: 40px 20px;
+        background-color: rgba(221, 218, 218, 0.405);
+        
+     }
+
+    .b1 h1 {
+        font-size: 56px; 
+        font-weight: 500;
+        margin-bottom: 25px;
+     }
+
+    .b1 p {
+        max-width: 700px;
+        margin: 0 auto;
+        font-size: 18px;
+        line-height: 1.8;
+        color: #777;
+    }
+
+            .slid {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 90%;
+        margin: 60px ;
+        }
+
+        .arrow {
+        width: 60px;
+        height: 60px;
+        border: 1px solid #eee;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 28px;
+        color: #999;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        }
+
+        .arrow:hover {
+        background-color: #f9f9f9;
+        color: #333;
+        }
+
+        .slider-container {
+  position: relative;
+  max-width: 1000px;
+  margin: 50px auto;
+  overflow: hidden;
+}
+.collection-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 80px auto;
+  
+}
+
+.collection-item {
+  width: 300px;
+  text-align: center;
+}
+
+.collection-item img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.collection-item h3 {
+  font-size: 18px;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.collection-item p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.collection-item a {
+  font-size: 14px;
+  font-weight: bold;
+  color: #222;
+  text-decoration: none;
+  border-bottom: 1px solid #222;
+  padding-bottom: 2px;
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.collection-item a:hover {
+  color: #000;
+  border-color: #000;
+}
+.collection-item img {
+  width: 100%;
+  height: auto;
+  transition: transform 0.6s ease-in-out;
+}
+
+.collection-item img:hover {
+  transform: scale(0.9); /* zoom effect */
+}
+
+
+
+  .features-section {
+    background: #fff;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    text-align: center;
+    flex-wrap: wrap;
+  }
+
+  .feature-box {
+    flex: 1 1 200px;
+    max-width: 250px;
+  }
+
+  .feature-box i {
+    font-size: 40px;
+    color: gray;
+    margin-bottom: 20px;
+    display: block;
+  }
+
+  .feature-box h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    font-weight: 600;
+  }
+
+  .feature-box p {
+    font-size: 14px;
+    color: #777;
+    line-height: 1.6;
+  }
+
+
+  .categories {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-bottom: 80px;
+      flex-wrap: wrap;
+    }
+
+    .category {
+      text-align: center;
+      max-width: 320px;
+    }
+
+    .category img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .category p {
+      margin-top: 10px;
+      font-size: 14px;
+      color: #444;
+      letter-spacing: 1px;
+    }
+
+    /* --- NEW ARRIVALS --- */
+    .arrivals-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 0 auto 30px auto;
+      max-width: 1200px;
+    }
+
+    .arrivals-header h2 {
+      font-size: 20px;
+      letter-spacing: 2px;
+      font-weight: 600;
+    }
+
+    .arrivals-header a {
+      font-size: 13px;
+      color: #222;
+      text-decoration: none;
+      font-weight: bold;
+      border-bottom: 1px solid #222;
+    }
+
+    .arrivals-grid {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      flex-wrap: wrap;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .arrival-item {
+      max-width: 250px;
+      text-align: left;
+    }
+
+    .arrival-item img {
+      width: 100%;
+      height: auto;
+      display: block;
+      margin-bottom: 12px;
+    }
+
+    .arrival-item h3 {
+      font-size: 14px;
+      font-weight: 500;
+      margin: 5px 0;
+      text-transform: uppercase;
+    }
+
+    .arrival-item p {
+      font-size: 14px;
+      color: #444;
+    }
+
+
+.arrival-item {
+  max-width: 250px;
+  text-align: left;
+  position: relative;
+  overflow: hidden;
+}
+
+.arrival-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-bottom: 12px;
+  transition: transform 0.4s ease;
+}
+
+.arrival-item:hover img {
+  transform: scale(1.05); /* zoom effect */
+}
+
+/* Heart (wishlist) icon */
+.wishlist-icon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: white;
+  border-radius: 50%;
+  padding: 8px;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.2);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.arrival-item:hover .wishlist-icon {
+  opacity: 1;
+}
+
+.wishlist-icon i {
+  color: #444;
+  font-size: 16px;
+}
+
+
+.categories img {
+  width: 100%;
+  height: auto;
+  transition: transform 0.6s ease-in-out;
+}
+
+.categories img:hover {
+  transform: scale(0.9); /* zoom effect */
+}
+
+
+ /* Heart (wishlist) icon */
+    .wishlist-icon {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: white;
+      border-radius: 50%;
+      padding: 8px;
+      box-shadow: 0px 2px 6px rgba(0,0,0,0.2);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .arrival-item:hover .wishlist-icon { 
+      opacity: 1; 
+    }
+
+    .wishlist-icon i { 
+      color: #444; 
+      font-size: 16px; 
+      }
+
+
+.n1{
+  width: 100%;
+  background-color: #f0eaea;
+}
+.collection-section {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 50px 0;
+      width: 50%;
+      height: 50%;
+      margin-left: 25%;
+      
+    }
+
+    .collection-container {
+      display: flex;
+      max-width: 1200px;
+      background-color: #fff;
+    }
+
+    .collection-image {
+      flex: 1;
+    }
+
+    .collection-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .collection-content {
+      flex: 1;
+      padding: 40px;
+    }
+
+    .collection-content h2 {
+      font-size: 28px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      line-height: 1.4;
+    }
+
+    .collection-content p {
+      color: #555;
+      font-size: 14px;
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+
+    .collection-content button {
+      background-color: #000;
+      color: #fff;
+      border: none;
+      padding: 12px 25px;
+      font-size: 12px;
+      font-weight: bold;
+      cursor: pointer;
+      text-transform: uppercase;
+    }
+
+    .collection-content button:hover {
+      background-color: #333;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .collection-container {
+        flex-direction: column;
+      }
+      .collection-content {
+        text-align: center;
+      }
+    }
+
+ .best-selling-section {
+      max-width: 1200px;
+      margin: 60px auto;
+      padding: 0 20px;
+     
+    }
+
+    .best-selling-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 30px;
+    }
+
+    .best-selling-header h2 {
+      font-size: 20px;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .best-selling-header a {
+      font-size: 12px;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: #000;
+      font-weight: bold;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+    }
+
+    .product-card {
+      text-align: center;
+    }
+
+    .product-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+
+    .product-title {
+      margin: 12px 0 6px;
+      font-size: 14px;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+
+    .product-price {
+      font-size: 14px;
+      color: #333;
+    }
+
+    /* Hover effect */
+    .product-card:hover img {
+      opacity: 0.9;
+    }
+    .z1{
+      width: 1000px;
+      margin-left: 300px;
+    }
+
+
+
+/* Banner Section */
+    .banner-section {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      margin: 40px 0;
+    }
+
+    .banner-section img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .circle-button {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 120px;
+      height: 120px;
+      border: 2px solid #fff;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      font-size: 24px;
+      background-color: rgba(0,0,0,0.3);
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .circle-button:hover {
+      background-color: rgba(0,0,0,0.6);
+    }
+
+    /* Testimonial Section */
+    .testimonial-section {
+      background-color: #f2f2f1;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .testimonial-section h4 {
+      font-size: 12px;
+      font-weight: bold;
+      text-transform: uppercase;
+      color: #1a1a1a;
+      margin-bottom: 20px;
+    }
+
+    .testimonial-quote {
+      font-size: 20px;
+      font-style: italic;
+      color: #555;
+      max-width: 700px;
+      margin: 0 auto 20px;
+      line-height: 1.6;
+    }
+
+    .testimonial-author {
+      font-size: 12px;
+      color: #777;
+      margin-bottom: 30px;
+    }
+
+    /* Slider Dots */
+    .dots {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      background: #ccc;
+      border-radius: 50%;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .dot.active {
+      background: #333;
+    }
+
+
+    .slider {
+    
+      max-width: 100%;
+      text-align: center;
+      position: relative;
+      height: 200px;
+    }
+
+    /* Hide radio buttons */
+    input[type="radio"] {
+      display: none;
+    }
+
+    .slide {
+      display: none;
+      padding: 40px 20px;
+      background: #f7f7f7;
+      border-radius: 10px;
+    }
+
+    .slide h6 {
+      font-weight: 600;
+      letter-spacing: 1px;
+      margin-bottom: 15px;
+    }
+
+    .slide p {
+      font-size: 1.5rem;
+      color: #666;
+      line-height: 1.6;
+    }
+
+    .slide small {
+      display: block;
+      margin-top: 15px;
+      font-weight: 500;
+      color: #999;
+    }
+
+    /* Show first slide by default */
+    #s1:checked ~ .slides .slide1,
+    #s2:checked ~ .slides .slide2,
+    #s3:checked ~ .slides .slide3 {
+      display: block;
+    }
+
+    /* Dots */
+    .navigation {
+      margin-top: 20px;
+    }
+
+    .bar {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      margin: 5px;
+      border-radius: 50%;
+      background: #bbb;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    input#s1:checked ~ .navigation label[for="s1"],
+    input#s2:checked ~ .navigation label[for="s2"],
+    input#s3:checked ~ .navigation label[for="s3"] {
+      background: #444;
+    }
+
+
+
+
+h2 {
+      font-size: 1.2rem;
+      font-weight: bold;
+      margin-bottom: 20px;
+      display: flex;
+      column-gap: 600px;
+      align-items: center;
+      text-transform: uppercase;
+    }
+    h2 a {
+      font-size: 0.9rem;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+    .grid {
+      display: grid;
+      gap: 20px;
+    }
+    /* Product Grid */
+    .products {
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      margin-bottom: 50px;
+    }
+    .product-card {
+      text-align: center;
+    }
+    .product-card img {
+      width: 100%;
+      border-radius: 5px;
+    }
+    .product-card h4 {
+      margin: 10px 0 5px;
+      font-size: 1rem;
+      font-weight: 500;
+    }
+    .product-card p {
+      font-size: 0.9rem;
+      color: #555;
+    }
+
+    /* Blog Grid */
+    .blogs {
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    }
+    .blog-card {
+      text-align: left ;
+    }
+    .blog-card img {
+      width: 100%;
+      border-radius: 5px;
+      margin-bottom: 10px;
+    }
+    .blog-meta {
+      font-size: 0.8rem;
+      color: #999;
+      text-transform: uppercase;
+      margin-bottom: 5px;
+    }
+    .blog-card h4 {
+      font-size: 1rem;
+      margin: 5px 0 10px;
+    }
+    .blog-card p {
+      font-size: 0.9rem;
+      color: #666;
+    }
+    .z2{
+      margin-left: 20%;
+    }
+
+
+
+    /* Brand Logos Row */
+    .brands {
+      display: flex;
+      justify-content: center;
+      gap: 50px;
+      padding: 30px 20px;
+      border-bottom: 1px solid #eee;
+    }
+    .brands img {
+      height: 30px;
+      opacity: 0.7;
+    }
+
+    /* Newsletter Section */
+    .newsletter {
+      background: #f6f6f6;
+      text-align: center;
+      padding: 60px 20px;
+      position: relative;
+  
+    }
+    .newsletter::before {
+      content: "NEWSLETTER NEWSLETTER NEWSLETTER NEWSLETTER NEWSLETTER";
+      position: absolute;
+      top: 20px;
+      left: 0;
+      right: 0;
+      font-size: 4rem;
+      font-weight: bold;
+      color: #eaeaea;
+      z-index: 0;
+      text-align: center;
+      opacity: 0.5;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+    .newsletter h2 {
+      position: relative;
+      z-index: 1;
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      margin-left: 40%;
+    }
+    .newsletter form {
+    
+      justify-content: center;
+      max-width: 500px;
+      margin: auto;
+      position: relative;
+      z-index: 1;
+      
+    }
+    .newsletter input {
+      padding: 12px;
+      width: 70%;
+      border: 1px solid #ccc;
+      outline: none;
+    }
+    .newsletter button {
+      width: 70%;
+
+      height: 30px;
+      border: none;
+      background: #222;
+      color: #fff;
+      cursor: pointer;
+      text-transform: uppercase;
+    }
+
+    /* Instagram Section */
+    .instagram {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 5px;
+      margin: 30px 0;
+    }
+    .instagram img {
+      width: 100%;
+      display: block;
+      height: auto;
+    }
+
+    /* Footer */
+   
+    
+    footer {
+      background: #fff;
+      border-top: 1px solid #eee;
+      font-weight: bold;
+    
+     margin-left: 20px;
+    }
+
+    /* Footer Grid */
+    .footer-top {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 2px;
+      margin-bottom: 30px;
+    }
+
+    .footer-top h4 {
+      font-size: 1rem;
+      text-transform: uppercase;
+      margin-bottom: 15px;
+    }
+
+    .footer-top p,
+    .footer-top a {
+      font-size: 0.9rem;
+      color: #555;
+      line-height: 1.6;
+      text-decoration: none;
+    }
+
+    .footer-top a:hover {
+      color: #000;
+    }
+
+    /* Social Icons */
+    .social {
+      margin-top: 15px;
+    }
+    .social a {
+      margin-right: 10px;
+      text-decoration: none;
+      font-size: 1.1rem;
+      color: #222;
+    }
+
+    /* Bottom Bar */
+    .footer-bottom {
+      border-top: 1px solid #eee;
+      padding: 15px 20px;
+      font-size: 0.8rem;
+      color: #777;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .footer-bottom span {
+      margin-right: 15px;
+    }
+    .footer-bottom img {
+      height: 20px;
+      margin-left: 5px;
+      vertical-align: middle;
+    }
+ 
+</style>
+
+
+
+
+</head>
+<body>
+  <div class="a1">
+    <div class="a">
+      <h1>KAIRA</h1>
+    </div>
+
+    <div class="home">
+      <a class="home_head">HOME ▼</a>
+      <div class="dropdown1">
+        <a >HOME LAYOUT 1</a>
+        <a >HOME LAYOUT 2</a>
+         <a >HOME LAYOUT 3</a>
+        <a >HOME LAYOUT 4</a>
+      </div>
+    </div>
+
+    <div class="shop">
+      <a class="shop_head">SHOP ▼</a>
+      <div class="dropdown2">
+        <a >SHOP LAYOUT 1</a>
+        <a >SHOP LAYOUT 2</a>
+      </div>
+    </div>
+
+    <div class="blog">
+      <a class="blog_head">BLOG ▼</a>
+      <div class="dropdown3">
+        <a >BLOG CLASSIC</a>
+        <a >BLOG GRID WITH SIDEBAR</a>
+        <a >BLOG GRID FOUR COLUMN</a>
+        <a>BLOG NO SIDEBAR</a>
+        <a>BLOG RIGHT SIDEBAR</a>
+        <a>SINGLE POST</a>
+        <a>SINGLE POST NO SIDEBAR</a>
+      </div>
+    </div>
+
+
+    <div class="pages">
+      <a class="pages_head">PAGES ▼</a>
+      <div class="dropdown4">
+        <a >ABOUT</a>
+        <a >CART</a>
+        <a >CHECKOUT</a>
+        <a>COMMING SOON</a>
+        <a>CONTACT</a>
+        <a>ERROR PAGE</a>
+        <a>SINGLE POST NO SIDEBAR</a>
+        <a >MY ACCOUNT</a>
+        <a >ORDER TRACKING</a>
+        <a >WHISLIST</a>
+      </div>
+    </div>
+    <div> BLOG</div>
+    <div>CONTACT</div>
+
+
+    <div class="a7">
+    <div class="a4">
+        <div>WISHLIST(0)</div>
+        
+    </div>
+    <div class="a4">
+        <div>CART(0)</div>
+
+    </div>
+    <div class="a4">
+        <a href="./nav_search.html"><img src="https://cdn-icons-png.flaticon.com/512/622/622669.png" alt="Search" width="25" class="nav_to_search" target="_blank"  ></a>
+
+
+    </div>
+      </div>
+        </div>
+
+
+
+
+
+  <div class="b1">
+    <h1>New Collections</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe voluptas ut dolorum consequuntur, adipisci repellat! Eveniet commodi voluptatem voluptate, eum minima, in suscipit explicabo voluptatibus harum, quibusdam ex repellat eaque!</p>
+  </div>
+
+
+  <div class="slid">
+  <div class="arrow">❮</div>
+  <div class="arrow">❯</div>
+</div>
+
+
+<div class="collection-grid">
+  <div class="collection-item">
+    <img src="https://themewagon.github.io/kaira/images/banner-image-5.jpg" alt="Leather Jacket">
+    <h3>SOFT LEATHER JACKETS</h3>
+    <p>Scelerisque duis aliquam qui lorem ipsum dolor amet, consectetur adipiscing elit.</p>
+    <a href="#">DISCOVER NOW</a>
+  </div>
+
+  <div class="collection-item">
+    <img src="https://themewagon.github.io/kaira/images/banner-image-6.jpg" alt="Casual Wear">
+    <h3>SOFT LEATHER JACKETS</h3>
+    <p>Scelerisque duis aliquam qui lorem ipsum dolor amet, consectetur adipiscing elit.</p>
+    <a href="#">DISCOVER NOW</a>
+  </div>
+
+  <div class="collection-item">
+    <img src="https://themewagon.github.io/kaira/images/banner-image-2.jpg" alt="Coats">
+    <h3>SOFT LEATHER JACKETS</h3>
+    <p>Scelerisque duis aliquam qui lorem ipsum dolor amet, consectetur adipiscing elit.</p>
+    <a href="#">DISCOVER NOW</a>
+  </div>
+
+<!--   
+   <div class="collection-item">
+    <img src="https://themewagon.github.io/kaira/images/banner-image-2.jpg" alt="Coats">
+    <h3>SOFT LEATHER JACKETS</h3>
+    <p>Scelerisque duis aliquam qui lorem ipsum dolor amet, consectetur adipiscing elit.</p>
+    <a href="#">DISCOVER NOW</a>
+  </div>
+
+   <div class="collection-item">
+    <img src="https://themewagon.github.io/kaira/images/banner-image-2.jpg" alt="Coats">
+    <h3>SOFT LEATHER JACKETS</h3>
+    <p>Scelerisque duis aliquam qui lorem ipsum dolor amet, consectetur adipiscing elit.</p>
+    <a href="#">DISCOVER NOW</a>
+  </div> -->
+</div>
+
+
+<section class="features-section">
+  <div class="feature-box">
+    <i class="fa-solid fa-calendar-check"></i>
+    <h3>Book An Appointment</h3>
+    <p>At imperdiet dui accumsan sit amet nulla risus est ultricies quis.</p>
+  </div>
+
+  <div class="feature-box">
+    <i class="fa-solid fa-bag-shopping"></i>
+    <h3>Pick Up In Store</h3>
+    <p>At imperdiet dui accumsan sit amet nulla risus est ultricies quis.</p>
+  </div>
+
+  <div class="feature-box">
+    <i class="fa-solid fa-gift"></i>
+    <h3>Special Packaging</h3>
+    <p>At imperdiet dui accumsan sit amet nulla risus est ultricies quis.</p>
+  </div>
+
+  <div class="feature-box">
+    <i class="fa-solid fa-arrows-rotate"></i>  <!-- fixed -->
+    <h3>Free Global Returns</h3>
+    <p>At imperdiet dui accumsan sit amet nulla risus est ultricies quis.</p>
+  </div>
+</section>
+
+
+<div class="categories">
+    <div class="category">
+      <img src="https://themewagon.github.io/kaira/images/cat-item1.jpg" alt="Men">
+      <p>SHOP FOR MEN</p>
+    </div>
+    <div class="category">
+      <img src="https://themewagon.github.io/kaira/images/cat-item2.jpg" alt="Women">
+      <p>SHOP FOR WOMEN</p>
+    </div>
+    <div class="category">
+      <img src="https://themewagon.github.io/kaira/images/cat-item3.jpg" alt="Accessories">
+      <p>SHOP ACCESSORIES</p>
+    </div>
+  </div>
+
+  <!-- NEW ARRIVALS -->
+  <div class="arrivals-header">
+    <h2>OUR NEW ARRIVALS</h2>
+    <a href="#">VIEW ALL PRODUCTS</a>
+  </div>
+
+  <div class="arrivals-grid">
+    <div class="arrival-item">
+      <img src="https://themewagon.github.io/kaira/images/product-item-1.jpg" alt="Dark Florish Onepiece">
+      <div class="wishlist-icon"><i class="fa-regular fa-heart"></i></div>
+      <h3>DARK FLORISH ONEPIECE</h3><p>$95.00</p>
+    </div>
+    <div class="arrival-item">
+      <img src="https://themewagon.github.io/kaira/images/product-item-3.jpg" alt="Baggy Shirt">
+      <div class="wishlist-icon"><i class="fa-regular fa-heart"></i></div>
+      <h3>BAGGY SHIRT</h3><p>$55.00</p>
+    </div>
+    <div class="arrival-item">
+      <img src="https://themewagon.github.io/kaira/images/product-item-2.jpg" alt="Cotton Off-White Shirt">
+      <div class="wishlist-icon"><i class="fa-regular fa-heart"></i></div>
+      <h3>COTTON OFF-WHITE SHIRT</h3><p>$65.00</p>
+    </div>
+    <div class="arrival-item">
+      <img src="https://themewagon.github.io/kaira/images/product-item-10.jpg" alt="Crop Sweater">
+      <div class="wishlist-icon"><i class="fa-regular fa-heart"></i></div>
+      <h3>CROP SWEATER</h3><p>$50.00</p>
+    </div>
+  </div>
+
+
+ <div class="n1"> 
+  <section class="collection-section">
+    <div class="collection-container">
+      <div class="collection-image">
+        <img src="https://themewagon.github.io/kaira/images/single-image-2.jpg" alt="Winter Collection">
+      </div>
+      <div class="collection-content">
+        <h2>CLASSIC WINTER COLLECTION</h2>
+        <p>
+          Dignissim lacus, turpis ut suspendisse vel tellus. Turpis purus,
+          gravida orci, fringilla a. Ac sed eu fringilla odio mi. Consequat
+          pharetra at magna imperdiet cursus ac faucibus sit libero. Ultricies
+          quam nunc, lorem sit lorem urna, pretium aliquam ut. In vel, quis
+          donec dolor id in. Pulvinar commodo mollis diam sed facilisis at cursus
+          imperdiet cursus ac faucibus sit faucibus sit libero.
+        </p>
+        <button>Shop Collection</button>
+      </div>
+    </div>
+  </section>
+ </div>
+
+
+ <div class="z1">
+  <section class="best-selling-section">
+    <div class="best-selling-header">
+      <h2>Best Selling Items</h2>
+      <a href="#">View All Products</a>
+    </div>
+
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="https://themewagon.github.io/kaira/images/product-item-5.jpg" alt="Dark Florish Onepiece">
+        <div class="product-title">Dark Florish Onepiece</div>
+        <div class="product-price">$95.00</div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://themewagon.github.io/kaira/images/product-item-6.jpg" alt="Baggy Shirt">
+        <div class="product-title">Baggy Shirt</div>
+        <div class="product-price">$55.00</div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://themewagon.github.io/kaira/images/product-item-9.jpg" alt="Cotton Off-White Shirt">
+        <div class="product-title">Cotton Off-White Shirt</div>
+        <div class="product-price">Add to Cart</div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://themewagon.github.io/kaira/images/product-item-10.jpg" alt="Handmade Crop Sweater">
+        <div class="product-title">Handmade Crop Sweater</div>
+        <div class="product-price">$50.00</div>
+      </div>
+    </div>
+  </section>
+ </div>
+
+
+ <!-- Banner Section -->
+  <section class="banner-section">
+    <img src="https://themewagon.github.io/kaira/images/video-image.jpg" alt="Collection Banner">
+    <div class="circle-button">▶</div>
+  </section>
+
+  
+  
+
+   <div class="slider">
+    <!-- Radio buttons -->
+    <input type="radio" name="slider" id="s1" checked>
+    <input type="radio" name="slider" id="s2">
+    <input type="radio" name="slider" id="s3">
+
+    <!-- Slides -->
+    <div class="slides">
+      <div class="slide slide1">
+        <h6>WE LOVE GOOD COMPLIMENT</h6>
+        <p>“More than expected crazy soft, flexible and best fitted white simple denim shirt.”</p>
+        <small>CASUAL WAY</small>
+      </div>
+      <div class="slide slide2">
+        <h6>WE LOVE GOOD COMPLIMENT</h6>
+        <p>“Best fitted white denim shirt more than expected, crazy soft and flexible.”</p>
+        <small>UPTOP</small>
+      </div>
+      <div class="slide slide3">
+        <h6>WE LOVE GOOD COMPLIMENT</h6>
+        <p>“The quality is unbelievable. Perfect fit, super soft and stylish!”</p>
+        <small>STYLE CLUB</small>
+      </div>
+    </div>
+
+    <!-- Navigation Dots -->
+    <div class="navigation">
+      <label for="s1" class="bar"></label>
+      <label for="s2" class="bar"></label>
+      <label for="s3" class="bar"></label>
+    </div>
+
+
+<section class="z2">
+    <h2>YOU MAY ALSO LIKE <a href="#">View All Products</a></h2>
+    <div class="grid products">
+      <div class="product-card">
+        <img src="https://themewagon.github.io/kaira/images/product-item-5.jpg" alt="Dark Florish Onepiece">
+        <h4>DARK FLORISH ONEPIECE</h4>
+        <p>$95.00</p>
+      </div>
+      <div class="product-card">
+        <img src="https://themewagon.github.io/kaira/images/product-item-6.jpg" alt="Baggy Shirt">
+        <h4>BAGGY SHIRT</h4>
+        <p>$55.00</p>
+      </div>
+      <div class="product-card">
+        <img src="https://themewagon.github.io/kaira/images/product-item-8.jpg" alt="Cotton Off-white Shirt">
+        <h4>COTTON OFF-WHITE SHIRT</h4>
+        <p>$65.00</p>
+      </div>
+      <div class="product-card">
+        <img src="https://themewagon.github.io/kaira/images/product-item-1.jpg" alt="Handmade Crop Sweater">
+        <h4>HANDMADE CROP SWEATER</h4>
+        <p>$50.00</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Section -->
+  <section class="z2">
+    <h2>READ BLOG POSTS <a href="#">&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;View All</a></h2>
+    <div class="grid blogs">
+      <div class="blog-card">
+        <img src="https://themewagon.github.io/kaira/images/post-image1.jpg" alt="Pastel Look">
+        <div class="blog-meta">FASHION / JUL 11, 2022</div>
+        <h4>HOW TO LOOK OUTSTANDING IN PASTEL</h4>
+        <p>Dignissim lacus, turpis ut suspendisse vel tellus. Turpis purus, gravida orci, fringilla...</p>
+      </div>
+      <div class="blog-card">
+        <img src="https://themewagon.github.io/kaira/images/post-image2.jpg" alt="Summer Trend">
+        <div class="blog-meta">FASHION / JUL 11, 2022</div>
+        <h4>TOP 10 FASHION TREND FOR SUMMER</h4>
+        <p>Turpis purus, gravida orci, fringilla dignissim lacus, turpis ut suspendisse vel tellus...</p>
+      </div>
+      <div class="blog-card">
+        <img src="https://themewagon.github.io/kaira/images/post-image3.jpg" alt="Crazy Fashion">
+        <div class="blog-meta">FASHION / JUL 11, 2022</div>
+        <h4>CRAZY FASHION WITH UNIQUE MOMENT</h4>
+        <p>Turpis purus, gravida orci, fringilla dignissim lacus, turpis ut suspendisse vel tellus...</p>
+      </div>
+    </div>
+  </section>
+
+
+
+<!-- Brand Logos -->
+  <section class="brands">
+    <img src="https://themewagon.github.io/kaira/images/logo1.png" alt="Brand 1">
+    <img src="https://themewagon.github.io/kaira/images/logo2.png" alt="Brand 2">
+    <img src="https://themewagon.github.io/kaira/images/logo3.png" alt="Brand 3">
+    <img src="https://themewagon.github.io/kaira/images/logo4.png" alt="Brand 4">
+    <img src="https://themewagon.github.io/kaira/images/logo5.png" alt="Brand 5">
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <h2>Sign Up For Our Newsletter</h2>
+    <form>
+      <input type="email" placeholder="Your Email Address"> <br>
+      <button type="submit">Sign Up</button>
+    </form>
+  </section>
+
+  <!-- Instagram Gallery -->
+  <section class="instagram">
+    <img src="https://themewagon.github.io/kaira/images/insta-item1.jpg" alt="Insta1">
+    <img src="https://themewagon.github.io/kaira/images/insta-item2.jpg" alt="Insta2">
+    <img src="https://themewagon.github.io/kaira/images/insta-item3.jpg" alt="Insta3">
+    <img src="https://themewagon.github.io/kaira/images/insta-item4.jpg" alt="Insta4">
+    <img src="https://themewagon.github.io/kaira/images/insta-item5.jpg" alt="Insta5">
+    <img src="https://themewagon.github.io/kaira/images/insta-item6.jpg" alt="Insta6">
+  </section>
+
+ <div class="lastuuu">
+  <footer>
+    <div class="footer-top">
+      <!-- About -->
+      <div>
+        <h4>Kaira</h4>
+        <p>Gravida massa volutpat aenean odio. Amet, turpis amet nullam fringilla elementum diam. In. Nisi, purus vitae, ultrices nunc. Sit ac et suscipit hendrerit.</p>
+        <div class="social">
+          <a href="#">🌐</a>
+          <a href="#">📘</a>
+          <a href="#">📷</a>
+          <a href="#">🐦</a>
+          <a href="#">📌</a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h4>Quick Links</h4>
+        <p><a href="#">Home</a></p>
+        <p><a href="#">About</a></p>
+        <p><a href="#">Services</a></p>
+        <p><a href="#">Single Item</a></p>
+        <p><a href="#">Contact</a></p>
+      </div>
+
+      <!-- Help & Info -->
+      <div>
+        <h4>Help & Info</h4>
+        <p><a href="#">Track Your Order</a></p>
+        <p><a href="#">Returns + Exchanges</a></p>
+        <p><a href="#">Shipping + Delivery</a></p>
+        <p><a href="#">Contact Us</a></p>
+        <p><a href="#">Find Us Easy</a></p>
+        <p><a href="#">FAQs</a></p>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h4>Contact Us</h4>
+        <p>Do you have any questions or suggestions?</p>
+        <p>contact@yourcompany.com</p>
+        <p>Do you need support? Give us a call.<br> +43 720 11 52 78</p>
+      </div>
+    </div>
+
+ </div>
+    <!-- Bottom Bar -->
+    <div class="footer-bottom">
+      <div>
+        <span>We ship with:</span>
+        <img src="https://themewagon.github.io/kaira/images/arct-icon.png" alt="DHL">
+        <img src="https://themewagon.github.io/kaira/images/dhl-logo.png" alt="UPS">
+        <span>Payment Option:</span>
+        <img src="https://themewagon.github.io/kaira/images/visa-card.png" alt="VISA">
+        <img src="https://themewagon.github.io/kaira/images/paypal-card.png" alt="MasterCard">
+        <img src="https://themewagon.github.io/kaira/images/master-card.png" alt="Amex">
+      </div>
+      <div>
+        © Copyright 2022 Kaira. All rights reserved.  
+        Design by <a href="#">TemplatesJungle</a>  
+        Distribution by <a href="#">ThemeWagon</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
